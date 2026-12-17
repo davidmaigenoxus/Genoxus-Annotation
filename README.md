@@ -3,8 +3,8 @@
 Genoxus Labs Team: genoxuslabs@gmail.com
 
 
-Version 1.1.1   
-June 27, 2026
+Version 1.2   
+Dec 16, 2026
 
 
 
@@ -30,8 +30,13 @@ This folder naming convention supports data partition by chromosome and bp locat
 
 In each of these folders there is a file called **clinvar.parquet**. This file contains all variants documented by ClinVar for the given chromosome's specific bp range. These variants are synchronized with update from NCBI ClinVar.
 
-There is a **misc** folder inside folder **GRCh=37**. A parquet file here contains all variants with unexpected chromosome coordinates.
+~~There is a **misc** folder inside folder **GRCh=37**. A parquet file here contains all variants with unexpected chromosome coordinates.~~
+Update: In GRCh=37 and GRCh38 folders, now we have 2 folders renamed as "chr=Un", which contain all variants with coordinates outside of regular ranges. 
 
+
+## ClinVar Release 
+
+The current Genoxus Annotation is based on ClinVar release Nov, 2026.
 
 ## Variant Schema
 
